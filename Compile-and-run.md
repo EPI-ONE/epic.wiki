@@ -25,7 +25,7 @@ cd ../bin
 # type ./epic-cli --help to see the options
 ``` 
 
-A default [config.toml](./config.toml) is provided. You may customize a number of things, e.g., how to use `spdlog`, by editing the config file.
+A default [config.toml](https://github.com/EPI-ONE/epic/blob/master/config.toml) is provided. You may customize a number of things, e.g., how to use `spdlog`, by editing the config file.
 
 ## Mining
 
