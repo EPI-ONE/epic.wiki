@@ -2,6 +2,8 @@
 
 After successful installation of all the dependencies, you may clone and compile the project
 
+> At this moment, you need an Ivy Bridge processor or a recent AMD processor that supports [rdrand](https://en.wikipedia.org/wiki/RDRAND).
+
 ```bash
 git clone https://github.com/epi-one/epic/
 cd epic && mkdir build && cd build
