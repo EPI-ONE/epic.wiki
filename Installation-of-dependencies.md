@@ -1,4 +1,3 @@
-# Installation of dependencies
 
 This project is tested on Ubuntu (18.04) and macOS (10.15). It is expected to run on Linux distributions, e.g., CentOS, without much trouble. The implementation of the code has so far never given any consideration to Windows operating systems. Thus, it is not expected to work on Windows without substantial additional work.
 
