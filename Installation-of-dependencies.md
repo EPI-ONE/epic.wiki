@@ -23,9 +23,9 @@ This project builds on several existing projects:
     - `openssl` [version 1.1](https://github.com/openssl/openssl)
     - `libsecp256k1`
     - `libevent` [version 2.1.11](https://github.com/libevent/libevent/releases)
-    - `RocksDB` [version 6.3.6](https://github.com/facebook/rocksdb) or up
+    - `RocksDB` [version 6.3.6](https://github.com/facebook/rocksdb)
     - `protobuf` [version 3.10.0](https://github.com/protocolbuffers/protobuf) 
-    - `gRPC` [version 1.24.3](https://github.com/grpc/grpc) or up
+    - `gRPC` [version 1.24.3](https://github.com/grpc/grpc)
     - `GoogleTest` [version 1.10.0](https://github.com/google/googletest)
 
 An installation script `sys-dep-install.sh` is provided in the folder `ci` for Ubuntu 18.04 and macOS 10.15. 
