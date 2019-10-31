@@ -1,6 +1,8 @@
 # Installation of dependencies
 
-This project is tested on Ubuntu (18.04) and macOS (10.15). The implementation of this project is written in C++ 17. 
+This project is tested on Ubuntu (18.04) and macOS (10.15). It is expected to run on Linux distributions, e.g., CentOS, without much trouble. The implementation of the code has so far never given any consideration to Windows operating systems. Thus, it is not expected to work on Windows without substantial additional work.
+
+The implementation of this project is written in C++ 17. 
 
 - C/C++ compiler and library
     - `gcc` version 8 or up on Linux. We recommend `clang` version 8 or up as an alternative (or better) compiler.
@@ -26,9 +28,11 @@ This project builds on several existing projects:
     - `gRPC` [version 1.24.3](https://github.com/grpc/grpc) or up
     - `GoogleTest` [version 1.10.0](https://github.com/google/googletest)
 
+An installation script `sys-dep-install.sh` is provided in the folder `ci` for Ubuntu 18.04 and macOS 10.15. 
+
 ## Basic tools via system installation
 
-We provide instructions for two operating systems: Ubuntu and macOS. Also, an installation script `sys-dep-install.sh` is provided in the folder `ci`. 
+The following are instructions for Ubuntu and macOS. 
 
 ### Ubuntu 18.04
 
