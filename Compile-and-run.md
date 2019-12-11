@@ -10,7 +10,7 @@ cd epic && mkdir build && cd build
 # Debug mode by default
 # cmake ..
 # Release mode
-cmake -DCAMKE_BUILD_TYPE=Release ..
+cmake -DCMAKE_BUILD_TYPE=Release ..
 make -j
 ```
 
