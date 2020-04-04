@@ -159,7 +159,7 @@ macOS:
 
 ```bash
 brew install protobuf
-# version 3.14.4 will be installed
+# version 3.11.4 will be installed
 
 ```
 
