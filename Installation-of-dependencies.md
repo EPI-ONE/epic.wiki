@@ -118,14 +118,14 @@ macOS:
 
 ```bash
 brew install cmake
-# version 3.15.4 will be installed
+# version 3.17 will be installed
 
 ```
 
 Linux:
 
 ```bash
-git clone -b v3.15.4 --single-branch https://github.com/Kitware/CMake.git
+git clone -b v3.17.0 --single-branch https://github.com/Kitware/CMake.git
 cd CMake
 ./bootstrap && make -j && sudo make install
 
@@ -145,7 +145,7 @@ export OPENSSL_ROOT_DIR="/usr/local/opt/openssl@1.1"
 Linux:
 
 ```bash
-git clone -b OpenSSL_1_1_1d https://github.com/openssl/openssl.git
+git clone -b OpenSSL_1_1_1f https://github.com/openssl/openssl.git
 cd openssl
 ./config && make -j && sudo make install
 
@@ -159,14 +159,14 @@ macOS:
 
 ```bash
 brew install protobuf
-# version 3.10.0 will be installed
+# version 3.14.4 will be installed
 
 ```
 
 Linux:
 
 ```bash
-git clone -b v3.10.0 --single-branch https://github.com/protocolbuffers/protobuf.git
+git clone -b v3.11.4 --single-branch https://github.com/protocolbuffers/protobuf.git
 cd protobuf
 git submodule update --init --recursive
 ./autogen.sh && ./configure && make -j
@@ -191,7 +191,7 @@ brew install grpc
 Linux:
 
 ```bash
-git clone -b v1.24.3 --single-branch https://github.com/grpc/grpc.git
+git clone -b v1.28.1 --single-branch https://github.com/grpc/grpc.git
 cd grpc
 git submodule update --init
 make -j
@@ -207,14 +207,14 @@ macOS:
 
 ```bash
 brew install rocksdb
-# version 6.3.6 will be installed
+# version 6.7.3 will be installed
 
 ```
 
 Linux:
 
 ```bash
-git clone -b v6.3.6 --single-branch https://github.com/facebook/rocksdb.git
+git clone -b v6.7.3 --single-branch https://github.com/facebook/rocksdb.git
 cd rocksdb
 make shared_lib -j
 sudo make install
